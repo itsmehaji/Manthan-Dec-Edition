@@ -1,0 +1,8 @@
+,rows,analysis_limitation
+exact_duplicate,8000,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+conflicting_LC,2000,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+cancelled_returned,21870,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+status_conflict,5757,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+invalid_dates,3020,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+delivered,141112,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+open,18241,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

@@ -1,0 +1,11 @@
+billing_bucket,rows,pct_of_retained,analysis_limitation
+comparable,136215,71.69,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+operationally_excluded,30647,16.13,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+outlier,7886,4.15,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+invalid_numeric,4431,2.33,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+reference_mismatch,3851,2.03,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+unmapped_contract,2568,1.35,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+conflicting_version,1528,0.8,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+currency_unresolved,1003,0.53,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+USD,954,0.5,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+extreme_weight,917,0.48,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

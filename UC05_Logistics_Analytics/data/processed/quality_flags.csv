@@ -1,0 +1,16 @@
+,affected_shipments,pct_of_retained,analysis_limitation
+weight_invalid,3580,1.88,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+charge_invalid,1472,0.77,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+weight_outlier,1046,0.55,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+dispatch_parse_error,2794,1.47,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+promised_parse_error,0,0.0,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+delivered_parse_error,0,0.0,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+delivery_before_dispatch,542,0.29,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+ambiguous_dispatch,1430,0.75,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+bad_dates,3336,1.76,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+status_conflict,5757,3.03,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+has_conflicting_version,1990,1.05,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+note_guardrail_flag,2188,1.15,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+unmapped_contract,2909,1.53,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+reference_inconsistent,7265,3.82,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+carrier_unrecognized,4356,2.29,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

@@ -1,0 +1,6 @@
+carrier_group,n,actual_inr,expected_inr,net_difference_inr,mean_difference_inr,analysis_limitation
+CR01,27354,7825319.39,7832472.963380601,-7153.573380601624,-0.2615183658917023,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR02,27204,8047988.68,8056725.469894129,-8736.78989412868,-0.32115828165448757,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR03,27066,8304481.14,8311235.452493128,-6754.312493128085,-0.24954971156166725,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR04,26986,8511034.22,8519528.327138253,-8494.107138252633,-0.3147597694453655,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR05,27605,8940306.0,8947555.193515746,-7249.193515745311,-0.26260436572161966,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

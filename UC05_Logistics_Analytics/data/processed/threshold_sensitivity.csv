@@ -1,0 +1,5 @@
+fixed_threshold_inr,predicted_n,flagged_n,flagged_pct,analysis_limitation
+15,144101,18712,12.985336673583111,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+25,144101,7886,5.472550502772361,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+50,144101,719,0.4989555936461232,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+75,144101,620,0.4302537803346264,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

@@ -1,0 +1,3 @@
+service_code_clean,n,on_time,late,on_time_pct,median_late_hours,analysis_limitation
+STD,70703,43909,26794,62.103446812723654,9.169954981527777,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+EXP,70409,43766,26643,62.15966708801432,9.143283092777777,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

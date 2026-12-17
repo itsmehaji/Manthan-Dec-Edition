@@ -1,0 +1,8 @@
+carrier_group,n,on_time,late,on_time_pct,median_late_hours,analysis_limitation
+CR05,27803,17322,10481,62.30262921267489,9.05211586111111,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR01,27674,17173,10501,62.054636120546355,9.238586485833334,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR02,27458,17189,10269,62.60106344234831,9.179246400277778,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR04,27412,17020,10392,62.08959579746096,9.280382589444445,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR03,27382,16856,10526,61.55868818932145,9.037810334305554,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+MISSING,2214,1386,828,62.601626016260155,8.711536598055556,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+CR99,1169,729,440,62.36099230111206,9.323072821111111,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.

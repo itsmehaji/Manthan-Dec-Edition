@@ -1,0 +1,23 @@
+test_billing_separation (test_reconciliation.TestReconciliation.test_billing_separation) ... ok
+test_carrier_service_route_filters (test_reconciliation.TestReconciliation.test_carrier_service_route_filters) ... ok
+test_empty_filters (test_reconciliation.TestReconciliation.test_empty_filters) ... ok
+test_notebook_baseline (test_reconciliation.TestReconciliation.test_notebook_baseline) ... ok
+test_quarantine_lineage (test_reconciliation.TestReconciliation.test_quarantine_lineage) ... ok
+test_queue_lookup (test_reconciliation.TestReconciliation.test_queue_lookup) ... ok
+test_snapshot (test_reconciliation.TestReconciliation.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.229s
+
+OK
+
+UI v2 non-Streamlit screen-body smoke tests (not browser tests):
+PASS overview: Received rows=200,000; 2 figures; 2 exports
+PASS delivery: Eligible delivered=141,112; 2 figures; 1 export
+PASS open: Overdue=18,241; 1 figure; 1 export
+PASS billing: Comparable INR=136,215; 2 figures
+PASS queue: Issue entries=109,853; 1 export
+PASS filtered delivery (CR01, EXP, H02 → H08): Eligible delivered=113
+PASS empty queue search: Issue entries=0; no export
+PASS empty tracker list (0–24h): Overdue=18,241 global to selection; no table export
+Python syntax compilation passed. Actual Streamlit/browser test pending: installation unavailable.

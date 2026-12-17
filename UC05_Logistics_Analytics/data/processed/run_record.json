@@ -1,0 +1,9 @@
+{
+  "source": "UC05_Logistics_Unclean_200k.csv",
+  "sha256": "eeddff008cd6005d9e45875f4f99310ada6a4b011f434b27eb2c4a947903c4c8",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "validation": "all assertions and snapshot checks passed",
+  "limitation": "Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings."
+}

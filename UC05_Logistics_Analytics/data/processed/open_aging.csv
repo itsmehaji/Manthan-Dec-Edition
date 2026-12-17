@@ -1,0 +1,6 @@
+aging_bucket,shipments,analysis_limitation
+Not overdue,0,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+0–24h,0,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+24–72h,126,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+3–7d,790,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
+>7d,17325,Reference JSON unavailable; inferred UTC cutoff and empirical INR benchmark; differences are not verified savings.
